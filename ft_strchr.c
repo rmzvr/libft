@@ -6,7 +6,7 @@
 /*   By: rzvir <rzvir@student.42.fr>                +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2024/10/08 10:29:22 by rzvir             #+#    #+#             */
-/*   Updated: 2024/10/09 16:57:41 by rzvir            ###   ########.fr       */
+/*   Updated: 2024/10/10 11:18:46 by rzvir            ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -17,15 +17,15 @@ char	*ft_strchr(const char *s, int c)
 	char	*p;
 
 	p = (char *)s;
-	if (*p == c)
-	{
-		return (p);
-	}
 	while (*p != '\0')
 	{
 		if (*p == c)
 			return (p);
 		p++;
+	}
+	if (*p == c)
+	{
+		return (p);
 	}
 	return (NULL);
 }

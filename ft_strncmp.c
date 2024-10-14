@@ -3,10 +3,10 @@
 /*                                                        :::      ::::::::   */
 /*   ft_strncmp.c                                       :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
-/*   By: rzvir <rzvir@student.42.fr>                +#+  +:+       +#+        */
+/*   By: rmzvr <rmzvr@student.42.fr>                +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2024/10/09 14:28:26 by rzvir             #+#    #+#             */
-/*   Updated: 2024/10/10 10:46:13 by rzvir            ###   ########.fr       */
+/*   Updated: 2024/10/13 19:52:49 by rmzvr            ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -17,7 +17,7 @@ int	ft_strncmp(const char *s1, const char *s2, size_t n)
 	const char	*p;
 
 	p = s1 + n;
-	while (s1 != p)
+	while (s1 != p && (*s1 != '\0' || *s2 != '\0'))
 	{
 		if (*s1 != *s2)
 		{
@@ -28,11 +28,3 @@ int	ft_strncmp(const char *s1, const char *s2, size_t n)
 	}
 	return (0);
 }
-
-/* int	main(void)
-{
-	printf("ft_strncmp: %d\n", ft_strncmp("\200", "\0", 3));
-	printf("strncmp: %d\n", strncmp("\200", "\0", 3));
-	
-	return (0);
-} */

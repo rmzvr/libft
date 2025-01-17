@@ -3,34 +3,14 @@
 /*                                                        :::      ::::::::   */
 /*   ft_itoa.c                                          :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
-/*   By: rmzvr <rmzvr@student.42.fr>                +#+  +:+       +#+        */
+/*   By: rzvir <rzvir@student.42.fr>                +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2024/10/11 13:06:08 by rzvir             #+#    #+#             */
-/*   Updated: 2024/10/12 13:13:32 by rmzvr            ###   ########.fr       */
+/*   Updated: 2024/12/30 11:27:35 by rzvir            ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
 #include "libft.h"
-
-static int	ft_nbrlen(int n)
-{
-	long	long_num;
-	size_t	nbr_length;
-
-	long_num = n;
-	nbr_length = 0;
-	if (long_num < 0)
-	{
-		long_num = long_num * -1;
-	}
-	while (long_num >= 10)
-	{
-		nbr_length++;
-		long_num = long_num / 10;
-	}
-	nbr_length++;
-	return (nbr_length);
-}
 
 char	*ft_itoa(int n)
 {
